@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-13T04:48:54+00:00",
+  "source_file": "/home/rabby/Downloads/cancer_path_discovery/Cosmic_CancerGeneCensus_Tsv_v105_GRCh38.tar",
+  "license_note": "COSMIC data under COSMIC licence (registration required); only aggregated counts reported here, raw gene list not redistributed.",
+  "n_cgc_genes": 770,
+  "endpoints_in_cgc": 15,
+  "endpoints_total": 15,
+  "endpoints_missing": [],
+  "paths_with_cgc_driver_intermediate_by_label": {
+    "1": {
+      "with": 3475,
+      "without": 868
+    },
+    "0": {
+      "with": 3335,
+      "without": 1008
+    }
+  },
+  "fisher_odds_ratio_positive_vs_negative": 1.2100401412197128,
+  "fisher_p_value": 0.00028827235641657015,
+  "unique_intermediates": 232,
+  "unique_intermediates_in_cgc": 94,
+  "test_probability_by_cgc_intermediate_presence": {
+    "True": {
+      "n": 1090,
+      "mean_probability": 0.6711
+    },
+    "False": {
+      "n": 276,
+      "mean_probability": 0.5511
+    }
+  },
+  "endpoint_role_in_cancer": {
+    "BRAF": {
+      "oncogene, fusion": 1
+    },
+    "EGFR": {
+      "oncogene": 1
+    },
+    "ERBB2": {
+      "oncogene, fusion": 1
+    },
+    "KRAS": {
+      "oncogene": 1
+    },
+    "MYC": {
+      "oncogene, fusion": 1
+    },
+    "NRAS": {
+      "oncogene": 1
+    },
+    "PIK3CA": {
+      "oncogene": 1
+    },
+    "APC": {
+      "TSG": 1
+    },
+    "ATM": {
+      "TSG": 1
+    },
+    "BRCA1": {
+      "TSG": 1
+    },
+    "BRCA2": {
+      "TSG": 1
+    },
+    "CDH1": {
+      "TSG": 1
+    },
+    "PTEN": {
+      "TSG": 1
+    },
+    "RB1": {
+      "TSG": 1
+    },
+    "TP53": {
+      "oncogene, TSG, fusion": 1
+    }
+  },
+  "use_note": "Evaluation-only external check; CGC membership was never used as a model feature or in annotation."
+}

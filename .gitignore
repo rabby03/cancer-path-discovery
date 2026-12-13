@@ -20,3 +20,7 @@ report.pdf
 
 # Downloaded external data cache (regenerable by scripts/intogen_external_check.py)
 data/external/
+
+# COSMIC downloads (licence-restricted; do not redistribute)
+Cosmic_CancerGeneCensus_Tsv_*.tar
+data/external/
