@@ -17,3 +17,6 @@ data/candidate_paths/path_evidence.jsonl
 submission/
 report.tex
 report.pdf
+
+# Downloaded external data cache (regenerable by scripts/intogen_external_check.py)
+data/external/

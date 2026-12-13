@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-13T04:39:05+00:00",
+  "source": "https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip",
+  "archive_member": "2024-06-18_IntOGen-Drivers/Compendium_Cancer_Genes.tsv",
+  "license": "CC0 1.0 (bundled LICENSE.txt in the IntOGen-Drivers-20240920.zip archive)",
+  "n_intogen_driver_genes_IS_DRIVER_true": 633,
+  "endpoints_in_drivers": 15,
+  "endpoints_total": 15,
+  "endpoints_missing": [],
+  "paths_with_driver_intermediate_by_label": {
+    "1": {
+      "with": 2954,
+      "without": 1389
+    },
+    "0": {
+      "with": 2713,
+      "without": 1630
+    }
+  },
+  "fisher_odds_ratio_positive_vs_negative": 1.2777504891389007,
+  "fisher_p_value": 6.310392635124862e-08,
+  "unique_intermediates": 232,
+  "unique_intermediates_in_drivers": 68,
+  "test_probability_by_driver_intermediate_presence": {
+    "True": {
+      "n": 895,
+      "mean_probability": 0.7305
+    },
+    "False": {
+      "n": 471,
+      "mean_probability": 0.4879
+    }
+  },
+  "cosmic_note": "COSMIC Cancer Gene Census CSV download checked 2026-12-13: redirects to login; no COSMIC data used.",
+  "use_note": "Evaluation-only external check. IntOGen membership was never used as a model feature or in annotation."
+}
