@@ -16,6 +16,34 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.common import resolve
 
 
+def fetch_citations(pmids):
+    """Formatted 'PMID:n Author et al. (Year) Title. Journal.' per PMID (live PubMed efetch)."""
+    import requests, xml.etree.ElementTree as ET
+    out = {}
+    uniq = sorted(set(pmids), key=int)
+    sess = requests.Session(); sess.headers["User-Agent"] = "cancer_path_discovery annotation_citations"
+    for i in range(0, len(uniq), 100):
+        chunk = uniq[i:i + 100]
+        if not chunk: continue
+        r = sess.get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+                     params={"db": "pubmed", "id": ",".join(chunk), "retmode": "xml"}, timeout=90)
+        root = ET.fromstring(r.content)
+        for art in root.iter("PubmedArticle"):
+            pm = art.find("./MedlineCitation/PMID").text.strip()
+            A = art.find("./MedlineCitation/Article")
+            t = A.find("ArticleTitle"); title = "".join(t.itertext()).strip() if t is not None else ""
+            y = A.find("./Journal/JournalIssue/PubDate/Year")
+            year = (y.text.strip()[:4] if y is not None and y.text else "")
+            j = A.find("./Journal/Title"); journal = "".join(j.itertext()).strip() if j is not None else ""
+            authors = []
+            for a in A.findall("./AuthorList/Author"):
+                ln = a.findtext("LastName") or ""
+                if ln: authors.append(ln)
+            auth = (authors[0] + " et al.") if len(authors) > 1 else (authors[0] if authors else "Unknown")
+            out[pm] = f"PMID:{pm} {auth} ({year}) {title}. {journal}".strip()
+    return out
+
+
 def pmids_of(s):
     return re.findall(r"PMID:\s*(\d+)", s or "")
 
@@ -55,6 +83,13 @@ def main():
             "n_paper_citations": len(all_pmids),
             "has_paper_citation": "yes" if all_pmids else "no",
         })
+    all_p = sorted({p for r in rows for p in r["all_citation_pmids"].split(";") if p.replace("PMID:", "").isdigit()})
+    all_p = [p.replace("PMID:", "") for p in all_p]
+    print(f"fetching formatted citations for {len(all_p)} unique PMIDs...", flush=True)
+    cit = fetch_citations(all_p)
+    for r in rows:
+        ids = [p.replace("PMID:", "") for p in r["all_citation_pmids"].split(";") if p]
+        r["formatted_citations"] = " | ".join(cit.get(p, f"PMID:{p}") for p in ids)
     out = resolve("data/annotations/annotation_citations.csv")
     with open(out, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
