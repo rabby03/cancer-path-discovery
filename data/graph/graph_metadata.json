@@ -1,0 +1,56 @@
+{
+  "software_version": "1.0.0",
+  "created_at": "2026-12-11T06:39:39+00:00",
+  "summary": {
+    "n_nodes": 1308,
+    "nodes_by_type": {
+      "pathway": 1029,
+      "intermediate_protein": 264,
+      "cancer_gene": 15
+    },
+    "n_edges": 13074,
+    "edges_by_relation": {
+      "member_of": 4657,
+      "physical_interaction": 4290,
+      "protein_association": 4127
+    },
+    "n_seed_genes": 22,
+    "n_expanded_proteins": 257,
+    "n_pathways": 1029
+  },
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "2 gene nodes lack MyGene metadata (kept explicit as missing)"
+    ]
+  },
+  "node_types": [
+    "cancer_gene",
+    "intermediate_protein",
+    "pathway"
+  ],
+  "relations": [
+    "protein_association",
+    "physical_interaction",
+    "regulates",
+    "member_of",
+    "participates_in"
+  ],
+  "software_environment": {
+    "python": "3.13.12",
+    "project": "1.0.0",
+    "numpy": "2.4.5",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.0",
+    "requests": "2.32.5",
+    "torch": "2.14.0+cu130",
+    "yaml": "6.0.3"
+  },
+  "notes": [
+    "Protein associations are undirected STRING functional associations.",
+    "member_of edges give pathway context only.",
+    "Unknown direction/sign preserved as unknown."
+  ],
+  "serialized_tensor_graph": "graph.pt"
+}

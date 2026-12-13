@@ -1,0 +1,5 @@
+[SYNTHETIC] nodes=19 edges=83 paths=81 by_length={2: 37, 3: 32, 4: 5, 1: 7}
+[SYNTHETIC] forward shape=(8,) loss=0.7201 grad_norm=5.212
+[SYNTHETIC] split sizes {'train': 57, 'val': 12, 'test': 12} leakage: False
+[SYNTHETIC] test metrics on RANDOM labels (expected ~chance): {'n_evaluated': 12, 'accuracy': 0.75, 'roc_auc': 0.2962962962962963}
+NOT A SCIENTIFIC RESULT.

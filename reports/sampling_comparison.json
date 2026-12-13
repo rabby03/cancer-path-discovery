@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-13T03:39:29+00:00",
+  "pool": "data/candidate_paths/candidate_paths.jsonl (8,686 paths; itself generated under the 50/pair shortest-first cap - see limitation)",
+  "limitation": "The pool is already cap-truncated, so this compares selection strategies on a biased pool; it does not estimate full-graph coverage. De novo stratified enumeration would require raising/removing the generator cap with the new sampler integrated into DFS ordering.",
+  "per_pair_cap_compared": 20,
+  "shortest_first_truncation": {
+    "strategy": "shortest_first_top20_per_pair",
+    "n_paths": 2100,
+    "by_length": {
+      "1": 70,
+      "2": 1306,
+      "3": 724
+    },
+    "label_counts_descriptive_only": {
+      "1": 1569,
+      "0": 531
+    },
+    "positive_fraction_descriptive_only": 0.7471428571428571,
+    "unique_intermediates": 197,
+    "mean_edge_score_1000": 937.4,
+    "pairs_covered": 105,
+    "runtime_s": 0.023
+  },
+  "stratified_sampling": {
+    "strategy": "length_stratified_diversity_seed42",
+    "n_paths": 2100,
+    "by_length": {
+      "1": 70,
+      "2": 827,
+      "3": 948,
+      "4": 255
+    },
+    "label_counts_descriptive_only": {
+      "1": 1476,
+      "0": 624
+    },
+    "positive_fraction_descriptive_only": 0.7028571428571428,
+    "unique_intermediates": 196,
+    "mean_edge_score_1000": 958.9,
+    "pairs_covered": 105,
+    "runtime_s": 0.052,
+    "sampler_stats": {
+      "seed": 42,
+      "per_pair_cap": 20,
+      "n_pool_paths": 8686,
+      "n_selected": 2100,
+      "n_pairs": 105,
+      "by_length": {
+        "1": 70,
+        "2": 827,
+        "3": 948,
+        "4": 255
+      },
+      "unique_intermediates_selected": 196,
+      "mean_edge_score_selected": 958.9459523809523
+    }
+  },
+  "full_pool_descriptive": {
+    "strategy": "full_pool_8686",
+    "n_paths": 8686,
+    "by_length": {
+      "1": 70,
+      "2": 1573,
+      "3": 6619,
+      "4": 424
+    },
+    "label_counts_descriptive_only": {
+      "1": 4343,
+      "0": 4343
+    },
+    "positive_fraction_descriptive_only": 0.5,
+    "unique_intermediates": 232,
+    "mean_edge_score_1000": 924.3,
+    "pairs_covered": 105
+  }
+}

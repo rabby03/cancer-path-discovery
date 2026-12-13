@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+cache/
+# Large generated evidence file (>100MB GitHub limit); stored split as
+# data/candidate_paths/path_evidence_part*.jsonl — reassemble with scripts/assemble_path_evidence.py
+data/candidate_paths/path_evidence.jsonl
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.blg
+*.abs
+*.synctex.gz
+# Manuscript/paper content — kept local, not published on GitHub
+submission/
+report.tex
+report.pdf

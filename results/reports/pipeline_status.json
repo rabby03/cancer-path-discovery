@@ -1,0 +1,17 @@
+{
+  "generated_by": "build",
+  "real_evidence_retrieved": false,
+  "reason": "build sandbox could not reach MyGene.info/STRING/Reactome (DNS failure)",
+  "seed_genes": 22,
+  "expanded_proteins": 0,
+  "reactome_pathways": 0,
+  "graph_nodes": 22,
+  "graph_edges": 0,
+  "candidate_paths": 0,
+  "annotated_paths": 0,
+  "training_possible": false,
+  "training_blocked_by": [
+    "no interaction evidence -> no candidate paths",
+    "no reviewed annotations"
+  ]
+}

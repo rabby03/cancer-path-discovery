@@ -1,0 +1,39 @@
+{
+ "original_file": "path_evidence.jsonl",
+ "original_bytes": 116591805,
+ "original_sha256": "e724dd4ff8d00486de6a410cccffcafd26a93d9b1272d0f1b43596bd3261c7ef",
+ "n_lines": 8686,
+ "chunking": "sequential line-boundary chunks, \u226425MiB each, concatenate in order",
+ "parts": [
+  {
+   "file": "path_evidence_part01.jsonl",
+   "bytes": 26195939,
+   "sha256": "690d4161e8d7c59c177734fe4ca38a73d26713fb8a70037c770bfe9fce851eb7",
+   "lines": 1681
+  },
+  {
+   "file": "path_evidence_part02.jsonl",
+   "bytes": 26193506,
+   "sha256": "71993f55c7a2802bd9967771939dcd0e505542dd3585b715180069fbcc335e07",
+   "lines": 1731
+  },
+  {
+   "file": "path_evidence_part03.jsonl",
+   "bytes": 26180035,
+   "sha256": "1107183e1a321dd86210ecd81048c962c81448cbe45d7d4c3c4bd5f985eb3507",
+   "lines": 894
+  },
+  {
+   "file": "path_evidence_part04.jsonl",
+   "bytes": 26208498,
+   "sha256": "8192eb6abc7f8ee2e7e7e262bb713bbf8b30cba4889b082cdc4b5e39293f23ef",
+   "lines": 2498
+  },
+  {
+   "file": "path_evidence_part05.jsonl",
+   "bytes": 11813827,
+   "sha256": "677359d239a9ce521590f83a35627d93b0bc375b0ad1401dfe3cc64c166b085b",
+   "lines": 1882
+  }
+ ]
+}

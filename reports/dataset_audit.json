@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-12-13T03:33:56+00:00",
+  "provenance": "scripts/dataset_audit.py over existing data/candidate_paths, data/graph and data/annotations files (read-only).",
+  "path_validation": {
+    "n_paths": 8686,
+    "n_paths_with_issues": 0,
+    "issue_counts": {},
+    "duplicate_node_sequences": 0,
+    "reverse_duplicate_pairs": 1
+  },
+  "distributions": {
+    "by_hop_count_label": {
+      "1|0": 50,
+      "1|1": 20,
+      "2|0": 438,
+      "2|1": 1135,
+      "3|0": 3431,
+      "3|1": 3188,
+      "4|0": 424
+    },
+    "by_endpoint_pair_label_top50": {
+      "CDH1->PTEN|0": 140,
+      "MYC->PTEN|0": 138,
+      "BRCA2->MYC|0": 129,
+      "CDH1->MYC|0": 121,
+      "BRAF->CDH1|0": 120,
+      "BRCA2->CDH1|0": 105,
+      "BRAF->PTEN|0": 104,
+      "BRAF->MYC|0": 96,
+      "BRCA2->PTEN|0": 90,
+      "APC->CDH1|0": 89,
+      "BRAF->BRCA1|0": 87,
+      "ATM->CDH1|0": 81,
+      "BRCA1->CDH1|0": 81,
+      "BRCA2->EGFR|0": 74,
+      "CDH1->EGFR|0": 73,
+      "EGFR->MYC|0": 72,
+      "PTEN->RB1|0": 72,
+      "BRAF->BRCA2|0": 71,
+      "ATM->PTEN|0": 69,
+      "MYC->TP53|0": 68,
+      "BRCA1->MYC|0": 61,
+      "BRCA1->PTEN|0": 61,
+      "ATM->MYC|0": 58,
+      "CDH1->TP53|0": 58,
+      "ATM->EGFR|0": 56,
+      "ATM->BRAF|0": 55,
+      "CDH1->RB1|0": 55,
+      "APC->MYC|0": 54,
+      "BRCA2->PIK3CA|0": 54,
+      "MYC->RB1|0": 54,
+      "BRAF->EGFR|0": 53,
+      "ERBB2->MYC|0": 53,
+      "APC->BRAF|0": 51,
+      "CDH1->ERBB2|0": 51,
+      "ATM->BRCA1|1": 50,
+      "ATM->BRCA2|1": 50,
+      "BRAF->KRAS|1": 50,
+      "BRAF->NRAS|1": 50,
+      "BRAF->TP53|0": 50,
+      "BRCA1->BRCA2|1": 50,
+      "BRCA2->RB1|0": 50,
+      "EGFR->ERBB2|1": 50,
+      "EGFR->KRAS|1": 50,
+      "EGFR->NRAS|1": 50,
+      "EGFR->PIK3CA|1": 50,
+      "ERBB2->KRAS|1": 50,
+      "ERBB2->NRAS|1": 50,
+      "ERBB2->PIK3CA|1": 50,
+      "KRAS->NRAS|1": 50,
+      "KRAS->PIK3CA|1": 50
+    },
+    "n_endpoint_pairs": 105,
+    "intermediate_frequency_top30": {
+      "CTNNB1": 619,
+      "STAT3": 581,
+      "SIRT1": 497,
+      "PARP1": 472,
+      "GSK3B": 447,
+      "PIK3CD": 405,
+      "HSP90AA1": 397,
+      "CASP3": 381,
+      "SRC": 343,
+      "HSP90AB1": 333,
+      "PIK3R1": 294,
+      "RAF1": 287,
+      "AKT1": 274,
+      "AR": 273,
+      "PIK3CB": 271,
+      "MDM2": 269,
+      "PIK3CG": 256,
+      "MTOR": 247,
+      "SNAI1": 222,
+      "CDK4": 217,
+      "PTK2": 198,
+      "MAPK3": 180,
+      "HDAC2": 175,
+      "FOXO3": 172,
+      "SP1": 172,
+      "SMARCA4": 158,
+      "HDAC1": 152,
+      "CDK2": 147,
+      "CDH2": 146,
+      "PCNA": 145
+    },
+    "n_unique_intermediates": 232,
+    "relation_combination_top20": {
+      "(('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'))": 2285,
+      "(('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'), ('protein_association',))": 935,
+      "(('protein_association',), ('protein_association',), ('protein_association',))": 745,
+      "(('physical_interaction', 'protein_association'), ('protein_association',), ('physical_interaction', 'protein_association'))": 633,
+      "(('physical_interaction', 'protein_association'), ('protein_association',), ('protein_association',))": 596,
+      "(('protein_association',), ('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'))": 527,
+      "(('protein_association',), ('protein_association',), ('physical_interaction', 'protein_association'))": 475,
+      "(('protein_association',), ('protein_association',))": 441,
+      "(('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'))": 438,
+      "(('protein_association',), ('physical_interaction', 'protein_association'), ('protein_association',))": 423,
+      "(('physical_interaction', 'protein_association'), ('protein_association',))": 380,
+      "(('protein_association',), ('physical_interaction', 'protein_association'))": 314,
+      "(('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'))": 216,
+      "(('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'), ('protein_association',))": 70,
+      "(('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'), ('protein_association',), ('physical_interaction', 'protein_association'))": 54,
+      "(('protein_association',),)": 44,
+      "(('physical_interaction', 'protein_association'), ('protein_association',), ('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'))": 37,
+      "(('physical_interaction', 'protein_association'),)": 26,
+      "(('physical_interaction', 'protein_association'), ('physical_interaction', 'protein_association'), ('protein_association',), ('protein_association',))": 15,
+      "(('physical_interaction', 'protein_association'), ('protein_association',), ('protein_association',), ('physical_interaction', 'protein_association'))": 13
+    },
+    "mean_edge_score_by_label": {
+      "1": {
+        "n": 4343,
+        "mean": 960.1508220124338,
+        "min": 702.0,
+        "max": 999.0
+      },
+      "0": {
+        "n": 4343,
+        "mean": 888.3760603269629,
+        "min": 701.0,
+        "max": 999.0
+      }
+    },
+    "n_pathways_by_label": {
+      "1": {
+        "n": 4343,
+        "mean": 15.938752014736357,
+        "min": 1,
+        "max": 107
+      },
+      "0": {
+        "n": 4343,
+        "mean": 1.8982270320055261,
+        "min": 0,
+        "max": 14
+      }
+    }
+  },
+  "annotation_tiers_by_label": {
+    "database_stage2_rule|1": 3707,
+    "literature_edge_supported_pmid|1": 309,
+    "database_fulltext_deep_dive|1": 327,
+    "database_stage2_rule|0": 629,
+    "database_fulltext_deep_dive|0": 197,
+    "database_stage2_rule_collected_negative|0": 3517
+  },
+  "evidence_source_combinations_by_label": {
+    "STRING|1": 4343,
+    "STRING|0": 4343
+  },
+  "original_vs_final_collection": {
+    "initial_generation_total": 5250,
+    "initial_by_length_hops": {
+      "2": 1586,
+      "3": 3594,
+      "1": 70
+    },
+    "final_by_length_hops": {
+      "1": 70,
+      "2": 1573,
+      "3": 6619,
+      "4": 424
+    },
+    "collected_negatives_n": 3517,
+    "collected_negatives_by_length": {
+      "3": 3093,
+      "4": 424
+    },
+    "collected_negatives_labels": {
+      "0": 3517
+    }
+  },
+  "label_interpretation": {
+    "1": "cancer-associated evidence (paper/source-verified)",
+    "0": "no established cancer-association evidence (NOT proof of biological unrelatedness)",
+    "complete_path_literature_support": "not separately recorded; literature support is recorded at edge level for PMID-backed paths"
+  },
+  "n_paths_passing_all_checks": 8686
+}

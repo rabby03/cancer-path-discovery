@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Cancer Path Discovery — Evidence-Traced Annotation and Relation-Aware Graph Learning of Candidate Cancer-Associated Molecular Paths"
+message: "If you use this software or the derived datasets, please cite this repository and the corresponding manuscript (Computers in Biology and Medicine, in preparation). Data sources STRING, Reactome, NCBI Gene and MyGene.info must also be cited (see REPRODUCIBILITY.md)."
+type: software
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+authors:
+  - family-names: "Rabby"
+    given-names: "Mohd Fozla"
+    orcid: "https://orcid.org/0009-0007-3390-9180"
+    affiliation: "Khulna University"
+keywords:
+  - cancer pathways
+  - heterogeneous graph
+  - graph neural network
+  - STRING
+  - Reactome
+  - literature verification
+abstract: "Pipeline and datasets for evidence-traced annotation of 8,686 candidate cancer-associated molecular paths in a heterogeneous STRING/Reactome/NCBI-gene graph, with a relation-aware Path GNN benchmark (five-seed balanced accuracy 0.932 +/- 0.004)."
+repository-code: "https://github.com/rabby03/cancer-path-discovery"
+url: "https://github.com/rabby03/cancer-path-discovery"

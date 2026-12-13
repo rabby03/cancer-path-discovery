@@ -1,0 +1,26 @@
+{
+  "path_id": "CP_000001",
+  "gene_symbols": ["APC", "AKT1", "ATM"],
+  "path": "APC - AKT1 - ATM",
+  "annotation_status": "annotated",
+  "annotation_label": "not_cancerous",
+  "confidence": "medium",
+  "label_meaning": "No evidence that this specific 2-hop path is a cancer-causing/causal mechanism. This is a path-level verdict, not a gene-level verdict: all three genes are individually cancer-relevant.",
+  "rationale": [
+    "Gene level: APC is a tumor suppressor (loss -> Wnt/beta-catenin activation, familial adenomatous polyposis/colorectal cancer); AKT1 is a proto-oncogene kinase (PI3K/AKT hyperactivation -> proliferation/survival in many cancers); ATM is a DNA-damage checkpoint tumor suppressor (loss -> genome instability, ataxia-telangiectasia cancer predisposition). Sources: NCBI Gene 324 (APC), 207 (AKT1), 472 (ATM).",
+    "Edge level: both edges are STRING protein_association only, undirected, sign unknown (APC-AKT1 score 728: experimental 0.551, textmining 0.421, physical 0; AKT1-ATM score 843: experimental 0.436, textmining 0.734, physical 0). No direction, activation/inhibition, mutation, or cancer_context in the row (direction_known_fraction=0.0, cancer_context=null). Association is not causation (as stated in the row's own note).",
+    "Pathway level - hop 1: Reactome R-HSA-3769402 lists APC and AKT1 as participants in different sub-events (APC promotes disassembly of the beta-catenin transactivation complex, R-HSA-3364042; AKT phosphorylates CBY1, R-HSA-3769394), i.e. co-membership in a normal Wnt-off pathway, not a curated APC-AKT1 direct reaction.",
+    "Pathway level - hop 2: Reactome R-HSA-6804757 places AKT1 and ATM in TP53 degradation regulation via MDM2, but with OPPOSING effects: AKT phosphorylation of MDM2 promotes TP53 degradation, whereas ATM phosphorylation of MDM2/TP53 after DNA damage stabilizes TP53. A single AKT1-ATM association therefore does not form a coherent pro-cancer causal chain APC -> AKT1 -> ATM."
+  ],
+  "sources": [
+    "https://www.ncbi.nlm.nih.gov/gene/324",
+    "https://www.ncbi.nlm.nih.gov/gene/207",
+    "https://www.ncbi.nlm.nih.gov/gene/472",
+    "https://string-db.org/api/json/network?identifiers=APC%0dAKT1%0dATM&species=9606&required_score=700",
+    "https://reactome.org/content/detail/R-HSA-3769402",
+    "https://reactome.org/content/detail/R-HSA-6804757",
+    "https://reactome.org/ContentService/data/query/R-HSA-3769394",
+    "candidate_paths.csv row CP_000001"
+  ],
+  "caveat": "If your annotation scheme allows only cancerous/not_cancerous at gene level, this path would be 'cancer-associated genes, non-causal path' rather than a clean negative."
+}

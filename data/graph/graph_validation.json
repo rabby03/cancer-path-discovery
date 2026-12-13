@@ -1,0 +1,49 @@
+{
+  "computed_at": "2026-12-13T01:18:57+00:00",
+  "provenance": "Recomputed from data/graph/nodes.csv and edges.csv by scripts/export_graph_deliverables.py.",
+  "n_nodes": 1308,
+  "n_edges": 13074,
+  "duplicate_node_ids": 0,
+  "duplicate_edge_ids": 0,
+  "edges_with_invalid_endpoint_refs": 0,
+  "nodes_missing_id": 0,
+  "edges_with_invalid_score": 0,
+  "isolated_nodes_degree_zero": [],
+  "n_isolated_nodes": 0,
+  "protein_graph_components": {
+    "n_components": 1,
+    "largest_sizes": [
+      279
+    ]
+  },
+  "gene_nodes_without_entrez_id": [
+    "GENE:PHB",
+    "GENE:SLC9A3R1"
+  ],
+  "nodes_by_type": {
+    "intermediate_protein": 264,
+    "cancer_gene": 15,
+    "pathway": 1029
+  },
+  "edges_by_relation": {
+    "member_of": 4657,
+    "physical_interaction": 4290,
+    "protein_association": 4127
+  },
+  "direction_counts": {
+    "source_to_target": 4657,
+    "undirected": 8417
+  },
+  "sign_counts": {
+    "unknown": 13074
+  },
+  "serialized_tensor_graph": "heterogeneous_graph.pt",
+  "serialization_note": "re-saved from existing data/graph/graph.pt (same node_index/edge_index_dict content)",
+  "builder_validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "2 gene nodes lack MyGene metadata (kept explicit as missing)"
+    ]
+  }
+}

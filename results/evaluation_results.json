@@ -1,0 +1,562 @@
+{
+  "exported_at": "2026-12-13T03:15:55+00:00",
+  "provenance": "Derived by scripts/export_evaluation_deliverables.py from results/metrics/path_evaluation.json (single-seed, balanced 8,686-path dataset) and results/predictions/path_predictions.csv (test split). No retraining was performed.",
+  "evaluation_scope": "test split only; gene-disjoint per training split_mode",
+  "split_mode": "source_gene (grouped by source gene; targets/intermediates may appear in other splits)",
+  "split_sizes": {
+    "train": 6060,
+    "val": 1260,
+    "test": 1366
+  },
+  "gene_overlap_across_splits": {
+    "pairs": {
+      "train-val": {
+        "source": 0,
+        "target": 11,
+        "endpoint": 12,
+        "all": 165
+      },
+      "train-test": {
+        "source": 0,
+        "target": 8,
+        "endpoint": 9,
+        "all": 140
+      },
+      "val-test": {
+        "source": 0,
+        "target": 8,
+        "endpoint": 9,
+        "all": 122
+      }
+    },
+    "duplicate_path_ids_across_splits": 0,
+    "duplicate_node_sequences_across_splits": 0,
+    "required_disjoint_scope": "source",
+    "leakage_detected": false
+  },
+  "gnn": {
+    "n_evaluated": 1366,
+    "n_positive": 905,
+    "n_negative": 461,
+    "threshold": 0.5,
+    "accuracy": 0.9385065885797951,
+    "balanced_accuracy": 0.9386920099231792,
+    "macro_precision": 0.9267767743259345,
+    "macro_recall": 0.9386920099231792,
+    "macro_f1": 0.932220450115187,
+    "roc_auc": 0.9872245059383278,
+    "pr_auc": 0.9938216504691715,
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          433,
+          28
+        ],
+        [
+          56,
+          849
+        ]
+      ]
+    },
+    "per_class": {
+      "0": {
+        "precision": 0.885480572597137,
+        "recall": 0.9392624728850325,
+        "f1": 0.911578947368421,
+        "support": 461
+      },
+      "1": {
+        "precision": 0.9680729760547321,
+        "recall": 0.938121546961326,
+        "f1": 0.9528619528619529,
+        "support": 905
+      }
+    },
+    "auc_note": null
+  },
+  "baseline_majority_class": {
+    "n_evaluated": 1366,
+    "n_positive": 905,
+    "n_negative": 461,
+    "threshold": 0.5,
+    "accuracy": 0.3374816983894583,
+    "balanced_accuracy": 0.5,
+    "macro_precision": 0.16874084919472915,
+    "macro_recall": 0.5,
+    "macro_f1": 0.2523262178434592,
+    "roc_auc": 0.5,
+    "pr_auc": 0.6625183016105417,
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          461,
+          0
+        ],
+        [
+          905,
+          0
+        ]
+      ]
+    },
+    "per_class": {
+      "0": {
+        "precision": 0.3374816983894583,
+        "recall": 1.0,
+        "f1": 0.5046524356869184,
+        "support": 461
+      },
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 905
+      }
+    },
+    "auc_note": null
+  },
+  "baseline_path_feature_logreg": {
+    "n_evaluated": 1366,
+    "n_positive": 905,
+    "n_negative": 461,
+    "threshold": 0.5,
+    "accuracy": 0.924597364568082,
+    "balanced_accuracy": 0.9260663223115735,
+    "macro_precision": 0.9105242494226328,
+    "macro_recall": 0.9260663223115735,
+    "macro_f1": 0.9173303735580349,
+    "roc_auc": 0.9822413441833152,
+    "pr_auc": 0.9903905381110868,
+    "confusion_matrix": {
+      "labels": [
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          429,
+          32
+        ],
+        [
+          71,
+          834
+        ]
+      ]
+    },
+    "per_class": {
+      "0": {
+        "precision": 0.858,
+        "recall": 0.93058568329718,
+        "f1": 0.8928199791883454,
+        "support": 461
+      },
+      "1": {
+        "precision": 0.9630484988452656,
+        "recall": 0.9215469613259668,
+        "f1": 0.9418407679277244,
+        "support": 905
+      }
+    },
+    "auc_note": null
+  },
+  "ablations": {
+    "no_string": {
+      "n_evaluated": 1366,
+      "n_positive": 905,
+      "n_negative": 461,
+      "threshold": 0.5,
+      "accuracy": 0.9377745241581259,
+      "balanced_accuracy": 0.9376074112246977,
+      "macro_precision": 0.92610814444154,
+      "macro_recall": 0.9376074112246977,
+      "macro_f1": 0.9313797857886241,
+      "roc_auc": 0.9843410313874474,
+      "pr_auc": 0.9924064024787541,
+      "confusion_matrix": {
+        "labels": [
+          0,
+          1
+        ],
+        "matrix": [
+          [
+            432,
+            29
+          ],
+          [
+            56,
+            849
+          ]
+        ]
+      },
+      "per_class": {
+        "0": {
+          "precision": 0.8852459016393442,
+          "recall": 0.9370932754880694,
+          "f1": 0.9104320337197049,
+          "support": 461
+        },
+        "1": {
+          "precision": 0.9669703872437357,
+          "recall": 0.938121546961326,
+          "f1": 0.9523275378575434,
+          "support": 905
+        }
+      },
+      "auc_note": null
+    },
+    "no_reactome": {
+      "n_evaluated": 1366,
+      "n_positive": 905,
+      "n_negative": 461,
+      "threshold": 0.5,
+      "accuracy": 0.8799414348462665,
+      "balanced_accuracy": 0.8764012895339222,
+      "macro_precision": 0.862365442525354,
+      "macro_recall": 0.8764012895339222,
+      "macro_f1": 0.8684332311450955,
+      "roc_auc": 0.9629918145755685,
+      "pr_auc": 0.9805751480055197,
+      "confusion_matrix": {
+        "labels": [
+          0,
+          1
+        ],
+        "matrix": [
+          [
+            399,
+            62
+          ],
+          [
+            102,
+            803
+          ]
+        ]
+      },
+      "per_class": {
+        "0": {
+          "precision": 0.7964071856287425,
+          "recall": 0.8655097613882863,
+          "f1": 0.8295218295218295,
+          "support": 461
+        },
+        "1": {
+          "precision": 0.9283236994219654,
+          "recall": 0.887292817679558,
+          "f1": 0.9073446327683616,
+          "support": 905
+        }
+      },
+      "auc_note": null
+    },
+    "no_gene_metadata": {
+      "n_evaluated": 1366,
+      "n_positive": 905,
+      "n_negative": 461,
+      "threshold": 0.5,
+      "accuracy": 0.9363103953147877,
+      "balanced_accuracy": 0.9338418762958258,
+      "macro_precision": 0.9256043077501881,
+      "macro_recall": 0.9338418762958258,
+      "macro_f1": 0.9294844751565123,
+      "roc_auc": 0.9866324708476648,
+      "pr_auc": 0.9933751625545364,
+      "confusion_matrix": {
+        "labels": [
+          0,
+          1
+        ],
+        "matrix": [
+          [
+            427,
+            34
+          ],
+          [
+            53,
+            852
+          ]
+        ]
+      },
+      "per_class": {
+        "0": {
+          "precision": 0.8895833333333333,
+          "recall": 0.9262472885032538,
+          "f1": 0.9075451647183846,
+          "support": 461
+        },
+        "1": {
+          "precision": 0.9616252821670429,
+          "recall": 0.9414364640883978,
+          "f1": 0.9514237855946399,
+          "support": 905
+        }
+      },
+      "auc_note": null
+    },
+    "no_relation": {
+      "n_evaluated": 1366,
+      "n_positive": 905,
+      "n_negative": 461,
+      "threshold": 0.5,
+      "accuracy": 0.9333821376281113,
+      "balanced_accuracy": 0.9279071439699909,
+      "macro_precision": 0.9239290463525835,
+      "macro_recall": 0.9279071439699909,
+      "macro_f1": 0.9258640771835196,
+      "roc_auc": 0.9855346891815774,
+      "pr_auc": 0.9929983121860105,
+      "confusion_matrix": {
+        "labels": [
+          0,
+          1
+        ],
+        "matrix": [
+          [
+            420,
+            41
+          ],
+          [
+            50,
+            855
+          ]
+        ]
+      },
+      "per_class": {
+        "0": {
+          "precision": 0.8936170212765957,
+          "recall": 0.911062906724512,
+          "f1": 0.9022556390977443,
+          "support": 461
+        },
+        "1": {
+          "precision": 0.9542410714285714,
+          "recall": 0.9447513812154696,
+          "f1": 0.9494725152692949,
+          "support": 905
+        }
+      },
+      "auc_note": null
+    }
+  },
+  "ablation_and_baseline_table": [
+    {
+      "method": "full_gnn",
+      "accuracy": 0.9385065885797951,
+      "balanced_accuracy": 0.9386920099231792,
+      "macro_precision": 0.9267767743259345,
+      "macro_recall": 0.9386920099231792,
+      "macro_f1": 0.932220450115187,
+      "roc_auc": 0.9872245059383278,
+      "pr_auc": 0.9938216504691715,
+      "mcc_derived_from_confusion_matrix": 0.8654
+    },
+    {
+      "method": "majority",
+      "accuracy": 0.3374816983894583,
+      "balanced_accuracy": 0.5,
+      "macro_precision": 0.16874084919472915,
+      "macro_recall": 0.5,
+      "macro_f1": 0.2523262178434592,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6625183016105417,
+      "mcc_derived_from_confusion_matrix": 0.0
+    },
+    {
+      "method": "logistic_regression",
+      "accuracy": 0.924597364568082,
+      "balanced_accuracy": 0.9260663223115735,
+      "macro_precision": 0.9105242494226328,
+      "macro_recall": 0.9260663223115735,
+      "macro_f1": 0.9173303735580349,
+      "roc_auc": 0.9822413441833152,
+      "pr_auc": 0.9903905381110868,
+      "mcc_derived_from_confusion_matrix": 0.8364
+    },
+    {
+      "method": "no_gene_metadata",
+      "accuracy": 0.9363103953147877,
+      "balanced_accuracy": 0.9338418762958258,
+      "macro_precision": 0.9256043077501881,
+      "macro_recall": 0.9338418762958258,
+      "macro_f1": 0.9294844751565123,
+      "roc_auc": 0.9866324708476648,
+      "pr_auc": 0.9933751625545364,
+      "mcc_derived_from_confusion_matrix": 0.8594
+    },
+    {
+      "method": "no_reactome",
+      "accuracy": 0.8799414348462665,
+      "balanced_accuracy": 0.8764012895339222,
+      "macro_precision": 0.862365442525354,
+      "macro_recall": 0.8764012895339222,
+      "macro_f1": 0.8684332311450955,
+      "roc_auc": 0.9629918145755685,
+      "pr_auc": 0.9805751480055197,
+      "mcc_derived_from_confusion_matrix": 0.7386
+    },
+    {
+      "method": "no_relation",
+      "accuracy": 0.9333821376281113,
+      "balanced_accuracy": 0.9279071439699909,
+      "macro_precision": 0.9239290463525835,
+      "macro_recall": 0.9279071439699909,
+      "macro_f1": 0.9258640771835196,
+      "roc_auc": 0.9855346891815774,
+      "pr_auc": 0.9929983121860105,
+      "mcc_derived_from_confusion_matrix": 0.8518
+    },
+    {
+      "method": "no_string",
+      "accuracy": 0.9377745241581259,
+      "balanced_accuracy": 0.9376074112246977,
+      "macro_precision": 0.92610814444154,
+      "macro_recall": 0.9376074112246977,
+      "macro_f1": 0.9313797857886241,
+      "roc_auc": 0.9843410313874474,
+      "pr_auc": 0.9924064024787541,
+      "mcc_derived_from_confusion_matrix": 0.8636
+    }
+  ],
+  "mcc_note": "MCC values in ablation_and_baseline_table are derived arithmetically from the stored confusion matrices.",
+  "calibration": "Not computed: the project has no calibration implementation (no ECE/Brier/reliability analysis in src/evaluation/metrics.py).",
+  "ranking_files": [
+    "gene_ranking.csv",
+    "path_ranking.csv"
+  ],
+  "ranking_scope": "Test-split predictions only (1,366 paths); scores are model probabilities, not biological evidence.",
+  "multi_seed_existing_file": {
+    "seeds": [
+      1,
+      42,
+      100,
+      1000,
+      2000
+    ],
+    "epochs_per_run_cap": 65,
+    "test_n": 1366,
+    "note": "Balanced-dataset multi-seed rerun (muti_seed.py, 65-epoch cap, fixed saved split, test_n=1366), completed 2026-12-13. It supersedes the earlier superseded-snapshot run (35-epoch cap, test_n=747); see EXPERIMENTS.md.",
+    "summary_mean_std": {
+      "full": {
+        "accuracy": {
+          "mean": 0.9286,
+          "std": 0.006,
+          "values": [
+            0.9261,
+            0.9348,
+            0.9319,
+            0.9319,
+            0.918
+          ]
+        },
+        "balanced_accuracy": {
+          "mean": 0.9318,
+          "std": 0.0044,
+          "values": [
+            0.9325,
+            0.9386,
+            0.9337,
+            0.9284,
+            0.9259
+          ]
+        },
+        "macro_f1": {
+          "mean": 0.9219,
+          "std": 0.0061,
+          "values": [
+            0.9196,
+            0.9287,
+            0.9253,
+            0.9245,
+            0.9112
+          ]
+        },
+        "roc_auc": {
+          "mean": 0.9855,
+          "std": 0.0013,
+          "values": [
+            0.9851,
+            0.9872,
+            0.9869,
+            0.9847,
+            0.9837
+          ]
+        },
+        "pr_auc": {
+          "mean": 0.993,
+          "std": 0.0006,
+          "values": [
+            0.9928,
+            0.9939,
+            0.9936,
+            0.9927,
+            0.9921
+          ]
+        }
+      },
+      "no_gene_metadata": {
+        "accuracy": {
+          "mean": 0.9284,
+          "std": 0.0048,
+          "values": [
+            0.9224,
+            0.9334,
+            0.9261,
+            0.9348,
+            0.9253
+          ]
+        },
+        "balanced_accuracy": {
+          "mean": 0.9244,
+          "std": 0.0039,
+          "values": [
+            0.9255,
+            0.929,
+            0.9256,
+            0.9248,
+            0.917
+          ]
+        },
+        "macro_f1": {
+          "mean": 0.9206,
+          "std": 0.0048,
+          "values": [
+            0.9152,
+            0.926,
+            0.9186,
+            0.9268,
+            0.9166
+          ]
+        },
+        "roc_auc": {
+          "mean": 0.985,
+          "std": 0.002,
+          "values": [
+            0.981,
+            0.9865,
+            0.9854,
+            0.9863,
+            0.9857
+          ]
+        },
+        "pr_auc": {
+          "mean": 0.9927,
+          "std": 0.0009,
+          "values": [
+            0.991,
+            0.9933,
+            0.9928,
+            0.9933,
+            0.993
+          ]
+        }
+      }
+    }
+  },
+  "caveat": "Software validation is not scientific validation. Metrics are only as meaningful as the reviewed labels, the number of independent genes/paths, and the leakage controls; small test sets give unstable estimates."
+}

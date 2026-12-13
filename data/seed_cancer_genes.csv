@@ -1,0 +1,23 @@
+gene_symbol,cancer_role,label_source,label_confidence,is_seed,description
+KRAS,oncogene,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as an oncogene
+EGFR,oncogene,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as an oncogene
+MYC,oncogene,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as an oncogene
+PIK3CA,oncogene,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as an oncogene
+BRAF,oncogene,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as an oncogene
+NRAS,oncogene,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as an oncogene
+ERBB2,oncogene,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as an oncogene
+TP53,tumor_suppressor,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as a tumor suppressor
+BRCA1,tumor_suppressor,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as a tumor suppressor
+BRCA2,tumor_suppressor,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as a tumor suppressor
+RB1,tumor_suppressor,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as a tumor suppressor
+APC,tumor_suppressor,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as a tumor suppressor
+PTEN,tumor_suppressor,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as a tumor suppressor
+CDH1,tumor_suppressor,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as a tumor suppressor
+ATM,tumor_suppressor,user_supplied_seed_list,initial_seed_supplied,true,Seed gene supplied in the project specification as a tumor suppressor
+AKT1,unknown,pathway_context_only,not_applicable,true,Intermediate seed node; no cancer role assigned
+CDK4,unknown,pathway_context_only,not_applicable,true,Intermediate seed node; no cancer role assigned
+CTNNB1,unknown,pathway_context_only,not_applicable,true,Intermediate seed node; no cancer role assigned
+E2F1,unknown,pathway_context_only,not_applicable,true,Intermediate seed node; no cancer role assigned
+MAP2K1,unknown,pathway_context_only,not_applicable,true,Intermediate seed node; no cancer role assigned
+MAPK1,unknown,pathway_context_only,not_applicable,true,Intermediate seed node; no cancer role assigned
+MDM2,unknown,pathway_context_only,not_applicable,true,Intermediate seed node; no cancer role assigned

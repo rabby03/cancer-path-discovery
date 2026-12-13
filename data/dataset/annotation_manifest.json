@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-13T01:19:07+00:00",
+  "provenance": "Joined from data/candidate_paths/candidate_paths.jsonl, data/annotations/path_annotations.csv and path_label_sources.csv by scripts/export_path_dataset.py; no new labels were created.",
+  "n_paths": 8686,
+  "label_counts": {
+    "1": 4343,
+    "0": 4343
+  },
+  "source_type_counts": {
+    "database_source": 8377,
+    "paper_pmids": 309
+  },
+  "label_definitions": {
+    "1": "evidence-supported cancer-driving path (paper/source-verified)",
+    "0": "not-cancerous-evidence path",
+    "unknown": "insufficient evidence (excluded from supervised training; never treated as 0)"
+  },
+  "files": [
+    "path_dataset.jsonl",
+    "path_dataset.csv"
+  ],
+  "template": "../annotations/path_annotations_template.csv",
+  "leakage_note": "Label and provenance columns in this export are metadata only; model features are constructed by src/dataset/path_dataset.py without label access (tested).",
+  "resources_note": "No COSMIC Cancer Gene Census, OncoKB, IntOGen or CIViC data are integrated in the current dataset (licensing/access); endpoint driver roles come from the supplied seed list. See data/SOURCES.md."
+}

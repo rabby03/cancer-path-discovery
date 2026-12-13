@@ -1,0 +1,19 @@
+{
+  "title": "Cancer Path Discovery — evidence-traced candidate cancer-associated molecular paths and relation-aware Path GNN (software + data)",
+  "description": "Software pipeline (STRING/Reactome/NCBI enrichment, heterogeneous graph, candidate-path generation, evidence annotation, relation-aware Path GNN, evaluation) and derived datasets: heterogeneous graph (1,308 nodes / 13,074 edges), 8,686 labelled candidate paths with per-path provenance (309 PMID-backed with per-edge PubMed sentence proof), five-seed evaluation and biological interpretation reports. See REPRODUCIBILITY.md for data governance and licensing (STRING CC BY 4.0, Reactome data CC0).",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Rabby, Mohd Fozla", "affiliation": "Khulna University", "orcid": "0009-0007-3390-9180"}
+  ],
+  "keywords": [
+    "cancer pathways",
+    "heterogeneous graph",
+    "graph neural network",
+    "STRING",
+    "Reactome",
+    "evidence provenance",
+    "knowledge graph"
+  ],
+  "license": "MIT",
+  "version": "1.0.0"
+}

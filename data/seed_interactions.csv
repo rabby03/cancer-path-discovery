@@ -1,0 +1,16 @@
+source_gene,target_gene,relation,provenance_note
+EGFR,KRAS,signaling_upstream_downstream,Reactome/KEGG canonical EGFR-RAS signaling; verify/update via live enrichment
+KRAS,BRAF,signaling_upstream_downstream,Canonical RAS-RAF-MEK-ERK signaling
+BRAF,MAP2K1,signaling_upstream_downstream,Canonical RAF-MEK-ERK signaling
+MAP2K1,MAPK1,signaling_upstream_downstream,Canonical MEK-ERK signaling
+PIK3CA,AKT1,signaling_upstream_downstream,Canonical PI3K-AKT signaling
+PTEN,PIK3CA,negative_regulation,PTEN negatively regulates PI3K signaling
+ERBB2,PIK3CA,signaling_association,HER2/PI3K signaling association
+EGFR,PIK3CA,signaling_association,EGFR can signal through PI3K
+TP53,MDM2,regulatory_association,p53-MDM2 regulatory feedback
+ATM,TP53,signaling_upstream_downstream,DNA damage response can activate p53
+BRCA1,BRCA2,functional_association,Homologous recombination DNA repair
+APC,CTNNB1,negative_regulation,APC complex regulates beta-catenin
+RB1,E2F1,negative_regulation,RB1 regulates E2F transcriptional activity
+MYC,CDK4,functional_association,MYC-associated cell-cycle regulation
+CDH1,CTNNB1,functional_association,E-cadherin/beta-catenin cell adhesion complex

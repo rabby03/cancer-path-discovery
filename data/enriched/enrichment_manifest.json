@@ -1,0 +1,248 @@
+{
+  "software_version": "1.0.0",
+  "software_environment": {
+    "python": "3.13.12",
+    "project": "1.0.0",
+    "numpy": "2.4.5",
+    "pandas": "3.0.5",
+    "sklearn": "1.9.0",
+    "requests": "2.32.5",
+    "torch": "2.14.0+cu130",
+    "yaml": "6.0.3"
+  },
+  "started_at": "2026-12-11T06:32:32+00:00",
+  "completed_at": "2026-12-11T06:39:30+00:00",
+  "configuration": {
+    "species": 9606,
+    "string_min_score": 700,
+    "string_max_partners": 20,
+    "string_rounds": 1,
+    "string_fetch_physical": true,
+    "http_timeout": 30,
+    "http_max_retries": 4,
+    "http_backoff_seconds": 1.0,
+    "caller_identity": "cancer_path_discovery"
+  },
+  "n_seed_genes": 22,
+  "n_total_genes_after_expansion": 279,
+  "apis": {
+    "STRING": {
+      "api": "STRING",
+      "endpoints": [
+        "https://string-db.org/api/json/interaction_partners",
+        "https://string-db.org/api/json/network"
+      ],
+      "query_parameters": {
+        "species": 9606,
+        "required_score": 700,
+        "limit": 20,
+        "rounds": 1,
+        "scale": "API scores are floats 0-1; combined_score_1000 = round(1000*score)"
+      },
+      "n_requested_genes": 22,
+      "successful_records": 8857,
+      "failed_requests": 0,
+      "empty_responses": 0,
+      "status": "success",
+      "retry_count": 0,
+      "http_status_codes": {
+        "200": 5
+      },
+      "errors": [],
+      "started_at": "2026-12-11T06:32:32+00:00",
+      "completed_at": "2026-12-11T06:32:36+00:00",
+      "failed_items": [],
+      "empty_items": [],
+      "records_functional_total_after_merge": 4127,
+      "records_physical_total_after_merge": 4290,
+      "records_preserved_from_previous_runs": 0,
+      "new_proteins_discovered": 257
+    },
+    "MyGene.info": {
+      "api": "MyGene.info",
+      "endpoints": [
+        "https://mygene.info/v3/query"
+      ],
+      "query_parameters": {
+        "species": 9606,
+        "fields": "symbol,name,entrezgene,ensembl.gene,type_of_gene,summary,taxid,uniprot.Swiss-Prot",
+        "queries": [
+          "symbol:<g>",
+          "alias:<g> (fallback)"
+        ]
+      },
+      "n_requested_genes": 279,
+      "successful_records": 277,
+      "failed_requests": 0,
+      "empty_responses": 2,
+      "status": "success",
+      "retry_count": 0,
+      "http_status_codes": {
+        "200": 281
+      },
+      "errors": [],
+      "started_at": "2026-12-11T06:32:36+00:00",
+      "completed_at": "2026-12-11T06:34:27+00:00",
+      "failed_items": [],
+      "empty_items": [
+        "PHB",
+        "SLC9A3R1"
+      ],
+      "records_from_cache": 0,
+      "records_preserved_from_previous_runs": 0
+    },
+    "Reactome": {
+      "api": "Reactome",
+      "endpoints": [
+        "https://reactome.org/ContentService/data/mapping/{resource}/{identifier}/pathways",
+        "https://reactome.org/AnalysisService/identifiers/projection"
+      ],
+      "query_parameters": {
+        "species": 9606,
+        "routes": "UniProt, ENSEMBL, symbol (analysis)"
+      },
+      "n_requested_genes": 279,
+      "successful_records": 270,
+      "failed_requests": 0,
+      "empty_responses": 9,
+      "status": "success",
+      "retry_count": 0,
+      "http_status_codes": {
+        "200": 279,
+        "404": 17
+      },
+      "errors": [
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q9UI47/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/ENSEMBL/ENSG00000183230/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q6PIV2/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/ENSEMBL/ENSG00000176302/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q6PJQ5/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/ENSEMBL/ENSG00000189299/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q8N653/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/ENSEMBL/ENSG00000099949/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q9HBH9/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/ENSEMBL/ENSG00000099875/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q15256/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/ENSEMBL/ENSG00000153233/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q9NS23/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/ENSEMBL/ENSG00000068028/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q6ZVN7/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/UniProt/Q8TF42/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        },
+        {
+          "url": "https://reactome.org/ContentService/data/mapping/ENSEMBL/ENSG00000154127/pathways",
+          "params": "{'species': 9606}",
+          "status": 404,
+          "error": "http_404"
+        }
+      ],
+      "started_at": "2026-12-11T06:34:27+00:00",
+      "completed_at": "2026-12-11T06:39:28+00:00",
+      "genes_with_pathways": 270,
+      "unmapped_genes": [
+        "CTNNA3",
+        "FOXR1",
+        "FOXR2",
+        "LZTR1",
+        "MKNK2",
+        "PTPRR",
+        "RASSF1",
+        "SLC9A3R1",
+        "UBASH3B"
+      ],
+      "failed_items": [],
+      "records_from_cache": 0,
+      "records_preserved_from_previous_runs": 0,
+      "note": "'empty' = API answered, gene has no pathway; 'failed' = request error (distinct)"
+    }
+  },
+  "warnings": [],
+  "provenance": {
+    "STRING": "https://string-db.org (CC BY 4.0)",
+    "MyGene.info": "https://mygene.info",
+    "Reactome": "https://reactome.org (see LICENSES_AND_DATA_SOURCES.md)"
+  },
+  "interpretation_notes": [
+    "STRING scores are association confidences, not probabilities of causality or physical binding.",
+    "Reactome membership is pathway context, not a causal transition."
+  ]
+}

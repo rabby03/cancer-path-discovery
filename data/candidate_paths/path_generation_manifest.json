@@ -1,0 +1,87 @@
+{
+  "software_version": "1.0.0",
+  "generated_at": "2026-12-11T06:40:28+00:00",
+  "parameters": {
+    "max_path_length": 4,
+    "min_path_length": 1,
+    "min_string_score": 700,
+    "max_paths_per_pair": 50,
+    "max_total_paths": 200000,
+    "max_expansions_per_source": 2000000,
+    "allow_labeled_intermediates": false,
+    "min_pathway_nodes": 2
+  },
+  "n_labeled_endpoint_genes": 15,
+  "total_paths": 5250,
+  "unique_paths": 5250,
+  "paths_by_length": {
+    "2": 1586,
+    "3": 3594,
+    "1": 70
+  },
+  "paths_by_source_gene": {
+    "APC": 700,
+    "ATM": 650,
+    "BRAF": 600,
+    "BRCA1": 550,
+    "BRCA2": 500,
+    "CDH1": 450,
+    "EGFR": 400,
+    "ERBB2": 350,
+    "KRAS": 300,
+    "MYC": 250,
+    "NRAS": 200,
+    "PIK3CA": 150,
+    "PTEN": 100,
+    "RB1": 50
+  },
+  "paths_by_target_gene": {
+    "ATM": 50,
+    "BRAF": 100,
+    "BRCA1": 150,
+    "BRCA2": 200,
+    "CDH1": 250,
+    "EGFR": 300,
+    "ERBB2": 350,
+    "KRAS": 400,
+    "MYC": 450,
+    "NRAS": 500,
+    "PIK3CA": 550,
+    "PTEN": 600,
+    "RB1": 650,
+    "TP53": 700
+  },
+  "paths_with_intermediate_proteins": 5180,
+  "paths_with_reactome_context": 4906,
+  "paths_without_reactome_context": 344,
+  "paths_by_evidence_source": {
+    "Reactome+STRING": 4906,
+    "STRING": 344
+  },
+  "rejected_paths_and_hops": {
+    "non_traversable_relation_edge": 4657,
+    "hop_rejected_below_min_score_or_no_direction": 2001,
+    "repeated_node": 1327377,
+    "duplicate_reverse_orientation": 1576228,
+    "pair_limit_exceeded": 1974432
+  },
+  "sources_truncated_by_expansion_cap": [
+    "GENE:ATM",
+    "GENE:BRAF",
+    "GENE:BRCA1",
+    "GENE:CDH1",
+    "GENE:EGFR",
+    "GENE:ERBB2",
+    "GENE:KRAS",
+    "GENE:MYC",
+    "GENE:NRAS",
+    "GENE:PIK3CA",
+    "GENE:PTEN",
+    "GENE:RB1",
+    "GENE:TP53"
+  ],
+  "notes": [
+    "Candidate paths are hypotheses; STRING edges are undirected associations.",
+    "Source/target orientation of undirected paths is canonical (alphabetical), not causal."
+  ]
+}

@@ -1,0 +1,7 @@
+method,accuracy_mean,balanced_accuracy_mean,balanced_accuracy_std,macro_f1_mean,roc_auc_mean,pr_auc_mean,mcc_mean,sensitivity_mean,specificity_mean
+majority_train_prevalence,0.3375,0.5,0.0,0.2523,0.5,0.6625,0.0,0.0,1.0
+majority_test_oracle,0.6625,0.5,0.0,0.3985,0.5,0.6625,0.0,1.0,0.0
+logistic_regression,0.9246,0.9261,0.0,0.9173,0.9822,0.9904,0.8364,0.9215,0.9306
+random_forest,0.94,0.941,0.0024,0.9339,0.9875,0.9935,0.8689,0.9379,0.944
+hist_gradient_boosting,0.937,0.9397,0.0,0.9309,0.9877,0.9936,0.8636,0.9315,0.9479
+mlp,0.9356,0.9381,0.0028,0.9293,0.988,0.9939,0.8606,0.9304,0.9458

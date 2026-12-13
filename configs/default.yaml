@@ -1,0 +1,50 @@
+# All paths are relative to the project root.
+paths:
+  seed_genes: data/seed_cancer_genes.csv
+  enriched_dir: data/enriched
+  cache_dir: cache
+  graph_dir: data/graph
+  paths_dir: data/candidate_paths
+  annotations_dir: data/annotations
+  reviewed_annotations: data/annotations/path_annotations.csv   # verified from papers/sources (validated_from_paper)
+  optional_regulatory_evidence: data/raw/regulatory_evidence.csv # optional, user-provided
+  results_dir: results
+enrichment:
+  species: 9606
+  string_min_score: 700          # STRING scale 0-1000
+  string_max_partners: 20
+  string_rounds: 1
+  string_fetch_physical: true
+  http_timeout: 30
+  http_max_retries: 4
+  http_backoff_seconds: 1.0
+  caller_identity: cancer_path_discovery
+graph:
+  physical_min_score: 400
+path_generation:
+  max_path_length: 4
+  min_path_length: 1
+  min_string_score: 700
+  max_paths_per_pair: 50
+  max_total_paths: 200000
+  max_expansions_per_source: 2000000
+  allow_labeled_intermediates: false
+  min_pathway_nodes: 2
+model:
+  hidden_dim: 64
+  num_layers: 3
+  dropout: 0.2
+  relation_specific: true
+  cancer_type_vocab: []
+training:
+  epochs: 250
+  batch_size: 32
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 30
+  seed: 42
+  train_frac: 0.70
+  val_frac: 0.15
+  test_frac: 0.15
+  split_mode: source_gene      # source_gene | strict_endpoints | strict_all_nodes
+  mc_dropout_samples: 20
