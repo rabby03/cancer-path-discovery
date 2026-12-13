@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:39:05+00:00",
+  "generated_at": "2026-12-13T04:41:26+00:00",
   "source": "https://www.intogen.org/download?file=IntOGen-Drivers-20240920.zip",
   "archive_member": "2024-06-18_IntOGen-Drivers/Compendium_Cancer_Genes.tsv",
   "license": "CC0 1.0 (bundled LICENSE.txt in the IntOGen-Drivers-20240920.zip archive)",
@@ -32,5 +32,69 @@
     }
   },
   "cosmic_note": "COSMIC Cancer Gene Census CSV download checked 2026-12-13: redirects to login; no COSMIC data used.",
+  "unfiltered_driver_genes_n": 1024,
+  "endpoints_in_unfiltered_drivers": 15,
+  "endpoint_role_counts_compendium": {
+    "BRAF": {
+      "LoF": 3,
+      "Act": 54
+    },
+    "EGFR": {
+      "Act": 22
+    },
+    "ERBB2": {
+      "Act": 29,
+      "LoF": 1
+    },
+    "KRAS": {
+      "Act": 84
+    },
+    "MYC": {
+      "LoF": 2,
+      "Act": 2
+    },
+    "NRAS": {
+      "Act": 38,
+      "LoF": 2
+    },
+    "PIK3CA": {
+      "Act": 106,
+      "LoF": 3
+    },
+    "APC": {
+      "LoF": 41,
+      "Act": 2
+    },
+    "ATM": {
+      "LoF": 36,
+      "Act": 14
+    },
+    "BRCA1": {
+      "Act": 2,
+      "LoF": 9
+    },
+    "BRCA2": {
+      "LoF": 18,
+      "Act": 2
+    },
+    "CDH1": {
+      "LoF": 14,
+      "ambiguous": 1,
+      "Act": 3
+    },
+    "PTEN": {
+      "Act": 15,
+      "LoF": 63
+    },
+    "RB1": {
+      "LoF": 61,
+      "ambiguous": 3,
+      "Act": 1
+    },
+    "TP53": {
+      "LoF": 161,
+      "Act": 51
+    }
+  },
   "use_note": "Evaluation-only external check. IntOGen membership was never used as a model feature or in annotation."
 }

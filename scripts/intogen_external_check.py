@@ -36,6 +36,17 @@ def load_drivers():
 
 def main():
     drivers, member = load_drivers(); dset = set(drivers)
+    # Sensitivity: broader unfiltered-driver set + role concordance (same archive)
+    import zipfile as _z
+    _zz = _z.ZipFile(CACHE)
+    _unf_name = [n for n in _zz.namelist() if n.endswith("Unfiltered_drivers.tsv")][0]
+    _unf = list(csv.DictReader(_zz.read(_unf_name).decode("utf-8", errors="ignore").splitlines(), delimiter="\t"))
+    unf_drivers = sorted({r["SYMBOL"].upper() for r in _unf if str(r.get("DRIVER")).lower() == "true"})
+    _comp = list(csv.DictReader(_zz.read(member).decode("utf-8", errors="ignore").splitlines(), delimiter="\t"))
+    from collections import Counter as _C
+    _roles = {}
+    for _e in ("BRAF","EGFR","ERBB2","KRAS","MYC","NRAS","PIK3CA","APC","ATM","BRCA1","BRCA2","CDH1","PTEN","RB1","TP53"):
+        _roles[_e] = dict(_C(r["ROLE"] for r in _comp if r["SYMBOL"].upper() == _e))
     endpoints = ["BRAF", "EGFR", "ERBB2", "KRAS", "MYC", "NRAS", "PIK3CA",
                  "APC", "ATM", "BRCA1", "BRCA2", "CDH1", "PTEN", "RB1", "TP53"]
     ann = {r["path_id"]: r["label"] for r in csv.DictReader(open(resolve("data/annotations/path_annotations.csv")))}
@@ -64,6 +75,9 @@ def main():
         "unique_intermediates": len(inter), "unique_intermediates_in_drivers": sum(1 for g in inter if g.upper() in dset),
         "test_probability_by_driver_intermediate_presence": by_has,
         "cosmic_note": "COSMIC Cancer Gene Census CSV download checked 2026-12-13: redirects to login; no COSMIC data used.",
+        "unfiltered_driver_genes_n": len(unf_drivers),
+        "endpoints_in_unfiltered_drivers": sum(e in set(unf_drivers) for e in ["BRAF","EGFR","ERBB2","KRAS","MYC","NRAS","PIK3CA","APC","ATM","BRCA1","BRCA2","CDH1","PTEN","RB1","TP53"]),
+        "endpoint_role_counts_compendium": _roles,
         "use_note": "Evaluation-only external check. IntOGen membership was never used as a model feature or in annotation.",
     }
     write_json(resolve("results/intogen_external_check.json"), out)
@@ -78,6 +92,8 @@ def main():
              f"- Unique intermediates in IntOGen drivers: {out['unique_intermediates_in_drivers']}/{len(inter)}",
              f"- Mean stored test probability with driver intermediate: {by_has['True']['mean_probability']} (n={by_has['True']['n']}); without: {by_has['False']['mean_probability']} (n={by_has['False']['n']})",
              "- COSMIC Cancer Gene Census: download redirect to login (checked 2026-12-13); not used.",
+             f"- Sensitivity (unfiltered DRIVER=True set): {len(unf_drivers)} genes; endpoints present: {out['endpoints_in_unfiltered_drivers']}/15.",
+             "- Endpoint role concordance (compendium ROLE Act/LoF counts): oncogene endpoints are Act-dominant and tumour-suppressor endpoints LoF-dominant (MYC tied 2/2); see intogen_external_check.json.",
              "- Interpretation: driver intermediates are common in both classes in this dense graph; the modest enrichment in positives is consistent with the annotation rule and is not independent validation of individual paths.", ""]
     (resolve("results/intogen_external_check.md")).write_text("\n".join(lines))
     print(f"drivers={len(drivers)} endpoints={out['endpoints_in_drivers']}/15 OR={odds:.2f} p={pv:.3g}")
